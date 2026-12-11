@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">D3VSPAC3</title>
+  <desc id="description">Independent developers, shared momentum. A space for freelance developers to build together.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17162f"/>
+      <stop offset="0.55" stop-color="#171a38"/>
+      <stop offset="1" stop-color="#102c3a"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="12" fill="url(#background)"/>
+  <circle cx="920" cy="135" r="220" fill="url(#halo)"/>
+  <g fill="none" stroke="url(#orbit)" opacity="0.76">
+    <ellipse cx="930" cy="150" rx="185" ry="70" transform="rotate(-25 930 150)"/>
+    <ellipse cx="930" cy="150" rx="185" ry="70" transform="rotate(25 930 150)"/>
+    <circle cx="930" cy="150" r="46" opacity="0.7"/>
+  </g>
+  <g fill="#d8faff">
+    <circle cx="785" cy="81" r="3"/>
+    <circle cx="1061" cy="73" r="2.5"/>
+    <circle cx="1093" cy="211" r="3"/>
+    <circle cx="843" cy="237" r="2"/>
+    <circle cx="1010" cy="248" r="2.5"/>
+  </g>
+  <circle cx="930" cy="150" r="10" fill="#fff"/>
+  <circle cx="930" cy="150" r="19" fill="none" stroke="#a78bfa" stroke-opacity="0.6"/>
+  <text x="78" y="116" fill="#b9a2ff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" letter-spacing="4">INDEPENDENT DEVS · SHARED MOMENTUM</text>
+  <text x="74" y="185" fill="#fbfaff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="62" font-weight="750" letter-spacing="-2">D3VSPAC3</text>
+  <rect x="80" y="218" width="78" height="4" rx="2" fill="url(#orbit)"/>
+  <text x="174" y="226" fill="#c4c9dd" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">A space for freelance developers to build together.</text>
+</svg>
